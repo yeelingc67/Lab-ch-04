@@ -85,23 +85,23 @@ class MyHomePage extends StatelessWidget {
               children: <Widget>[
 
                  ElevatedButton(
-                  onPressed: () { print('กดปุ่ม Elevated'); },
+                  onPressed: () { print('กดปุ่ม 1'); },
                   child: const Text('1'),
                 ),
-                
-                const SizedBox(width: 10), // เว้นวรรคระหว่างปุ่ม
-                OutlinedButton(
-                  onPressed: () { print('กดปุ่ม Outlined'); },
+                ElevatedButton(
+                  onPressed: () { print('กดปุ่ม 1'); },
                   child: const Text('2'),
                 ),
-
-                const SizedBox(width: 10), // เว้นวรรคระหว่างปุ่ม
-                TextButton(
-                  onPressed: () { print('กดปุ่ม Text'); },
+                ElevatedButton(
+                  onPressed: () { print('กดปุ่ม 1'); },
                   child: const Text('3'),
                 ),
+                
+
               ],
             ),
+
+
             const SizedBox(height: 10), // ตัวเว้นวรรค
 
             // IconButton
